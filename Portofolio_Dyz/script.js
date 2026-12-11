@@ -174,8 +174,9 @@ const daftarProject = [
   { nama: "Project 02", ket: "Halaman Profil Sederhana", link: "projects/P2.HTML" },
   { nama: "Project 03", ket: "Halaman Deskripsi Sederhana", link: "projects/P3.HTML" },
   { nama: "Project 04", ket: "HTML List", link: "projects/P4_LIST.HTML" },
-  { nama: "Project 05", ket: "HTML Link", link: "projects/Pertemuan5/P5_LINK6.html" },
-  { nama: "Project 06", ket: "Praktik Gambar", link: "projects/Pertemuan6/P6_PraktikGambar.html" },
+    { nama: "Project 05", ket: "HTML Link", link: "projects/Pertemuan5/P5_LINK6.HTML" },
+  { nama: "Project 06", ket: "Praktik Gambar", link: "projects/Pertemuan6/P6_PraktikGambar.HTML" },
+
   { nama: "Project 07", ket: "HTML Table", link: "projects/P7_Table.HTML" },
   { nama: "Project 08", ket: "Website Pendaftaran", link: "projects/Pertemuan8/pendaftaran.html" },
   { nama: "Project 09", ket: "Profil Mahasiswa", link: "projects/Pertemuan9/P9_index.html" },
