@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Portal Mahasiswa Sistem Informasi</title>
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            margin: 40px;
+            color: #000;
+        }
+
+        header h1 {
+            margin-bottom: 5px;
+        }
+
+        header p {
+            margin: 2px 0;
+        }
+
+        nav a {
+            margin-right: 10px;
+            color: blue;
+            text-decoration: underline;
+        }
+
+        section {
+            margin-top: 20px;
+        }
+
+        section h2 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .profil-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            overflow: hidden;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .profil-img svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid black;
+        }
+
+        th,
+        td {
+            padding: 4px 10px;
+            text-align: left;
+        }
+
+        form label {
+            display: block;
+            margin-top: 8px;
+        }
+
+        form input,
+        form textarea {
+            margin-top: 2px;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Portal Mahasiswa Sistem informasi</h1>
+        <p>Universitas Pamulang</p>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Profil</a>
+            <a href="#">Akademik</a>
+            <a href="#">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="profil">
+            <h2>Profil Mahasiswa</h2>
+            <div class="profil-img">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="50" fill="#cfe2f3" />
+                    <circle cx="50" cy="38" r="18" fill="#f4c7a1" />
+                    <path d="M50 55 C30 55 15 70 15 90 L85 90 C85 70 70 55 50 55 Z" fill="#2c3e50" />
+                    <path d="M42 55 L50 75 L58 55 L50 60 Z" fill="#c0392b" />
+                </svg>
+            </div>
+            <p>Nama: Rifqy Dyaz Hermawan</p>
+            <p>NIM: 241091700301</p>
+            <p>Program Studi: Sistem Informasi</p>
+        </section>
+
+        <section id="akademik">
+            <h2>Data Akademik</h2>
+            <table>
+                <tr>
+                    <th>No</th>
+                    <th>Mata Kuliah</th>
+                    <th>SKS</th>
+                    <th>Nilai</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Pemrograman Web</td>
+                    <td>3</td>
+                    <td>A</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Mobile Programming</td>
+                    <td>3</td>
+                    <td>A</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="kegiatan">
+            <h2>Kegiatan Mahasiswa</h2>
+            <ul>
+                <li>Seminar Teknologi</li>
+                <li>Workshop Pemrograman</li>
+                <li>Organisasi Mahasiswa</li>
+            </ul>
+        </section>
+
+        <section id="kontak">
+            <h2>Kontak</h2>
+            <form>
+                <label for="nama">Nama:</label>
+                <input type="text" id="nama" name="nama">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+
+                <label for="pesan">Pesan:</label>
+                <textarea id="pesan" name="pesan" rows="3" cols="30"></textarea>
+
+                <button type="submit">Kirim</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sistem Informasi. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,80 @@
+/*halaman*/
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+    border: 3px solid #1e40af;
+    background-color: #2563e6;
+}
+
+/*nav*/
+nav {
+    text-align: center;
+    padding: 20px;
+    border: 3px solid #16a34a;
+    background-color: #bbf7d0;
+}
+
+nav a {
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+/*main*/
+main {
+    padding: 20px;
+    margin: 20px;
+    border: 3px dashed #64748b;
+    background-color: #e2e8f8;
+}
+
+/*section*/
+section {
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 3px solid #eab308;
+    background-color: #fef9c3;
+}
+
+/*artikel*/
+article {
+    padding: 15px;
+    margin: 15px 0;
+    border: 3px solid #f97316;
+    background-color: #ffffff;
+}
+
+/*footer*/
+footer {
+    text-align: center;
+    padding: 20px;
+    border: 3px solid #dc2626;
+    background-color: #fca5a5;
+}
+
+/*form*/
+input, select, textarea {
+    padding: 6px;
+    margin-top: 5px;
+    border: 1px solid #94a3b8;
+}
+
+button {
+    padding: 8px 20px;
+    margin-right: 8px;
+    background-color: #2563e6;
+    color: white;
+    font-weight: bold;
+    border: 2px solid #1e40af;
+    cursor: pointer;
+}
+
+button[type="reset"] {
+    background-color: #dc2626;
+    border-color: #991b1b;
+}

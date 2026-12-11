@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Website Pendaftaran Mahasiswa</h1>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="pendaftaran.html">Pendaftaran</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Form Pendaftaran</h2>
+            <form action="" method="GET"> 
+                <!-- Text -->
+                <div>
+                    <label for="nama">Nama :</label>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+                </div>
+                <br>
+
+                <!-- Email -->
+                <div>
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required>
+                </div>
+                <br>
+
+                <!-- Password -->
+                <div>
+                    <label for="pass">Password :</label>
+                    <input type="password" id="pass" name="pass" placeholder="Masukkan password Anda" required>
+                </div>
+                <br>
+
+                <!-- Date -->
+                <div>
+                    <label for="tanggal_lahir">Tanggal Lahir :</label>
+                    <input type="date" id="tanggal_lahir" name="tanggal_lahir">
+                </div>
+                <br>
+
+                <!-- Time -->
+                <div>
+                    <label for="waktu">Waktu Daftar :</label>
+                    <input type="time" id="waktu" name="waktu">
+                </div>
+                <br>
+
+                <!-- Upload -->
+                <div>
+                    <label for="profil">Upload Foto Profil :</label>
+                    <input type="file" id="profil" name="profil">
+                </div>
+                <br>
+
+                <!-- Radio Button -->
+                <div>
+                    <label>Jenis Kelamin :</label>
+                    <input type="radio" id="laki" name="gender" value="laki_laki">
+                    <label for="laki">Laki-laki</label>
+                    
+                    <input type="radio" id="perempuan" name="gender" value="perempuan">
+                    <label for="perempuan">Perempuan</label>
+                </div>
+                <br>
+
+                <!-- Option / Dropdown -->
+                <div>
+                    <label for="program_studi">Program Studi :</label>
+                    <select id="program_studi" name="program_studi">
+                        <option value="">-- Pilih Program Studi --</option>
+                        <option value="Sistem Informasi">Sistem Informasi</option>
+                        <option value="Teknik Sawit">Teknik Sawit</option>
+                        <option value="Hukum">Hukum</option>
+                    </select>
+                </div>
+                <br>
+
+                <!-- Checkbox -->
+                <div>
+                    <label>Minat :</label>
+                    <input type="checkbox" id="uiux" name="minat[]" value="UI/UX">
+                    <label for="uiux">UI/UX</label>
+
+                    <input type="checkbox" id="frontend" name="minat[]" value="Frontend">
+                    <label for="frontend">Front-end</label>
+
+                    <input type="checkbox" id="backend" name="minat[]" value="Backend">
+                    <label for="backend">Back-end</label>
+                </div>
+                <br>
+
+                <!-- Textarea -->
+                <div>
+                    <label for="alamat">Alamat :</label><br>
+                    <textarea id="alamat" name="alamat" rows="3" cols="30" placeholder="Masukkan alamat Anda"></textarea>
+                </div>
+                <br>
+
+                <button type="submit">Simpan</button>
+                <button type="reset">Reset</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>&copy; Website Pendaftaran</footer>
+</body>
+</html>

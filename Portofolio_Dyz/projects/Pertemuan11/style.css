@@ -1,0 +1,96 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0;
+    background-color: aliceblue;
+}
+header{
+    background-color: coral;
+    color: aliceblue;
+    text-align: center;
+    padding: 20px;
+}
+nav{
+    background-color: blue;
+    text-align: center;
+    padding: 20px;
+}
+nav a {
+    color: azure;
+    margin: 15px;
+    text-decoration: none;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+main{
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.banner{
+   background-color: coral;
+    text-align: center;
+    padding: 45px 20px;
+    border-radius: 10px;
+    margin-top: 35px;
+}
+.tombol{
+    display: inline-block;
+    background-color: blue;
+    color: azure;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+}
+.tombol.hover {
+    background-color: black;
+}
+.daftarproduk{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+.gambar{
+    font-size: 55px;
+    margin: 30px 0;
+}
+.produk{
+    background-color: cornflowerblue;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #00000012
+}
+.harga{
+    color: black;
+    font-weight: bold;
+}
+
+.produk button{
+    background-color: blue;
+    color: aliceblue;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+.produk button:hover{
+    background-color: black;
+}
+.tentang, .kontak {
+background-color: aliceblue;
+padding: 20px;
+margin-top: 25px;
+border-radius: 10px;
+box-shadow: 0 2px 8px #00000012;
+}
+
+footer{
+    background-color: blue;
+    color: aliceblue;
+    text-align: center;
+    padding: 15px;
+}

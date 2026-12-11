@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Buku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--header-->
+    <header>
+        <h1>Perpustakaan Digital</h1>
+        <p>Belajar mandiri, dari raung Perpustakaan</p>
+    </header>
+    <!--navbar-->
+    <nav>
+        <a href="index.html">beranda</a>
+        <a href="profil.html">profil</a>
+        <a href="katalog.html">katalogbuku</a>
+        <a href="pendaftaran.html">pendaftaran anggota</a>
+    </nav>
+    <!--main-->
+  <main>
+
+    <!-- ===== KATALOG 1: BUKU ===== -->
+    <section>
+        <h2>Katalog Buku</h2>
+        <p>Berikut daftar buku yang tersedia di Perpustakaan kampus</p>
+
+        <table class="katalog">
+            <caption>Katalog Buku Perpustakaan</caption>
+
+            <tr>
+                <th rowspan="2">Kategori</th>
+                <th rowspan="2">No</th>
+                <th rowspan="2">Judul</th>
+                <th rowspan="2">Penulis</th>
+                <th colspan="2">Informasi</th>
+                <th rowspan="2">Status</th>
+            </tr>
+            <tr>
+                <th>Tahun</th>
+                <th>Harga</th>
+            </tr>
+
+            <!-- Novel (4 buku) -->
+            <tr>
+                <td class="kategori" rowspan="4">Novel</td>
+                <td class="tengah">1</td>
+                <td>Laskar Pelangi</td>
+                <td>Andrea Hirata</td>
+                <td class="tengah">2005</td>
+                <td class="kanan">Rp 89.000</td>
+                <td class="tersedia">Tersedia</td>
+            </tr>
+            <tr>
+                <td class="tengah">2</td>
+                <td>Bumi Manusia</td>
+                <td>Pramoedya Ananta Toer</td>
+                <td class="tengah">1980</td>
+                <td class="kanan">Rp 115.000</td>
+                <td class="dipinjam">Dipinjam</td>
+            </tr>
+            <tr>
+                <td class="tengah">3</td>
+                <td>Negeri 5 Menara</td>
+                <td>Ahmad Fuadi</td>
+                <td class="tengah">2009</td>
+                <td class="kanan">Rp 85.000</td>
+                <td class="tersedia">Tersedia</td>
+            </tr>
+            <tr>
+                <td class="tengah">4</td>
+                <td>Cantik Itu Luka</td>
+                <td>Eka Kurniawan</td>
+                <td class="tengah">2002</td>
+                <td class="kanan">Rp 110.000</td>
+                <td class="habis">Habis</td>
+            </tr>
+
+            <!-- Pemrograman (4 buku) -->
+            <tr>
+                <td class="kategori" rowspan="4">Pemrograman</td>
+                <td class="tengah">5</td>
+                <td>Dasar-dasar HTML</td>
+                <td>Budi Santoso</td>
+                <td class="tengah">2020</td>
+                <td class="kanan">Rp 75.000</td>
+                <td class="tersedia">Tersedia</td>
+            </tr>
+            <tr>
+                <td class="tengah">6</td>
+                <td>Pemrograman Web untuk Pemula</td>
+                <td>Siti Aminah</td>
+                <td class="tengah">2022</td>
+                <td class="kanan">Rp 98.000</td>
+                <td class="habis">Habis</td>
+            </tr>
+            <tr>
+                <td class="tengah">7</td>
+                <td>Belajar CSS dari Nol</td>
+                <td>Ahmad Rizki</td>
+                <td class="tengah">2021</td>
+                <td class="kanan">Rp 80.000</td>
+                <td class="tersedia">Tersedia</td>
+            </tr>
+            <tr>
+                <td class="tengah">8</td>
+                <td>Basis Data untuk Pemula</td>
+                <td>Dewi Anggraini</td>
+                <td class="tengah">2019</td>
+                <td class="kanan">Rp 92.000</td>
+                <td class="dipinjam">Dipinjam</td>
+            </tr>
+
+            <!-- Pengembangan Diri (2 buku) -->
+            <tr>
+                <td class="kategori" rowspan="2">Pengembangan Diri</td>
+                <td class="tengah">9</td>
+                <td>Atomic Habits</td>
+                <td>James Clear</td>
+                <td class="tengah">2018</td>
+                <td class="kanan">Rp 108.000</td>
+                <td class="tersedia">Tersedia</td>
+            </tr>
+            <tr>
+                <td class="tengah">10</td>
+                <td>Filosofi Teras</td>
+                <td>Henry Manampiring</td>
+                <td class="tengah">2018</td>
+                <td class="kanan">Rp 98.000</td>
+                <td class="dipinjam">Dipinjam</td>
+            </tr>
+            <!-- Tabel 2: Peminjaman -->
+<table class="katalog">
+    <caption>Daftar Peminjaman Buku</caption>
+    <tr>
+        <th rowspan="2">No</th>
+        <th rowspan="2">Peminjam</th>
+        <th rowspan="2">Judul Buku</th>
+        <th colspan="2">Tanggal</th>
+        <th rowspan="2">Status</th>
+    </tr>
+    <tr>
+        <th>Pinjam</th>
+        <th>Kembali</th>
+    </tr>
+    <tr>
+        <td class="tengah">1</td>
+        <td>Rizky Pratama</td>
+        <td>Bumi Manusia</td>
+        <td class="tengah">15 Okt 2026</td>
+        <td class="tengah">22 Okt 2026</td>
+        <td class="dipinjam">Dipinjam</td>
+    </tr>
+    <tr>
+        <td class="tengah">2</td>
+        <td>Siti Nurhaliza</td>
+        <td>Filosofi Teras</td>
+        <td class="tengah">8 Okt 2026</td>
+        <td class="tengah">15 Okt 2026</td>
+        <td class="terlambat">Terlambat</td>
+    </tr>
+    <tr>
+        <td class="tengah">3</td>
+        <td>Andi Saputra</td>
+        <td>Basis Data untuk Pemula</td>
+        <td class="tengah">17 Okt 2026</td>
+        <td class="tengah">24 Okt 2026</td>
+        <td class="dipinjam">Dipinjam</td>
+    </tr>
+    <tr>
+        <td class="tengah">4</td>
+        <td>Maya Sari</td>
+        <td>Atomic Habits</td>
+        <td class="tengah">1 Okt 2026</td>
+        <td class="tengah">8 Okt 2026</td>
+        <td class="dikembalikan">Dikembalikan</td>
+    </tr>
+</table>
+
+<!-- Tabel 3: Jadwal layanan -->
+<table class="katalog">
+    <caption>Jadwal Layanan Perpustakaan</caption>
+    <tr>
+        <th>Hari</th>
+        <th>Layanan</th>
+        <th>Jam Buka</th>
+        <th>Jam Tutup</th>
+        <th>Status</th>
+    </tr>
+    <tr>
+        <td class="kategori" rowspan="3">Senin - Jumat</td>
+        <td>Peminjaman dan Pengembalian</td>
+        <td class="tengah">08.00</td>
+        <td class="tengah">16.00</td>
+        <td class="buka">Buka</td>
+    </tr>
+    <tr>
+        <td>Ruang Baca</td>
+        <td class="tengah">08.00</td>
+        <td class="tengah">20.00</td>
+        <td class="buka">Buka</td>
+    </tr>
+    <tr>
+        <td>Layanan Komputer</td>
+        <td class="tengah">09.00</td>
+        <td class="tengah">15.00</td>
+        <td class="terbatas">Kuota Terbatas</td>
+    </tr>
+    <tr>
+        <td class="kategori" rowspan="2">Sabtu</td>
+        <td>Peminjaman dan Pengembalian</td>
+        <td class="tengah">09.00</td>
+        <td class="tengah">13.00</td>
+        <td class="buka">Buka</td>
+    </tr>
+    <tr>
+        <td>Ruang Baca</td>
+        <td class="tengah">09.00</td>
+        <td class="tengah">15.00</td>
+        <td class="buka">Buka</td>
+    </tr>
+    <tr>
+        <td class="kategori">Minggu</td>
+        <td>Semua Layanan</td>
+        <td class="tengah">-</td>
+        <td class="tengah">-</td>
+        <td class="tutup">Tutup</td>
+    </tr>
+</table>
+
+        </table>
+    </section>
+
+    
+</main>
+    <footer>&copy; 2026 Perpustakaan Digital </footer>
+</body>
+</html>

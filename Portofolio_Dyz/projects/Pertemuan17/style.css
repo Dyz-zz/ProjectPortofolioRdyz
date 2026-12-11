@@ -1,0 +1,30 @@
+body{
+    background-color: aliceblue;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    transition: 0.3s;
+}
+.container{
+    width: 80%;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+button{
+    background-color: blue;
+    color: aliceblue;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+}
+body.dark{
+    background-color: #222;
+    color: aliceblue;
+
+}
+body.dark button{
+    background-color: chocolate;
+    color: black;
+}

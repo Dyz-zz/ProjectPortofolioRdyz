@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan7</title>
+</head>
+<body>
+    <header>
+        <h1>pemrograman web 1- table pada html</h1>
+        <p>pertemuankali ini akan membahas tentang bagaimana membuat table pada hmtl
+        </p>
+    </header>
+    <hr>
+    <!--table sederhana-->
+    <section>
+        <h2>1.Table Sederhana</h2>
+        <p>Berikut merupakan contoh table sederhana yang dibuat dengan tag table tr,th dan td</p>
+        <TABLE border="1">
+            <TR>
+                <td>no</td>
+                <td>nama</td>
+                <td>asal kelas</td>
+            </TR>
+
+            <tr>
+                <td>1</td>
+                <td>yeri</td>
+                <td>ulsan</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>budi</td>
+                <td>pixung</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>iwan</td>
+                <td>kopho</td>
+            </tr>
+
+        </TABLE>
+    </section>
+    <br>
+    <hr>
+    <!--table dengan atribut dan kolom, baris lebih banyak-->
+    <section>
+        <h2>2.table dengan atribut, kolom dan baris lenbih banyak</h2>
+        <table border="1" cellpadding = "10" cellspacing = "0">
+          <tr>
+            <th>no</th>
+            <th>nama</th>
+            <th>nim</th>
+            <th>prodi</th>
+            <th>kontak</th>
+          </tr>  
+          <tr>
+            <td>1</td>
+            <td>dyz</td>
+            <td>241091700301</td>
+            <td>SI</td>
+            <td>0987</td>
+          </tr>
+           <tr>
+            <td>2</td>
+            <td>rohendi</td>
+            <td>241091700294</td>
+            <td>SI</td>
+            <td>0568</td>
+          </tr>
+           <tr>
+            <td>3</td>
+            <td>Bayu</td>
+            <td>241091700320</td>
+            <td>SI</td>
+            <td>9999</td>
+          </tr>
+           <tr>
+            <td>4</td>
+            <td>hasan</td>
+            <td>241091700324</td>
+            <td>SI</td>
+            <td>1010</td>
+          </tr>
+           <tr>
+            <td>5</td>
+            <td>yusuf</td>
+            <td>241091700309</td>
+            <td>SI</td>
+            <td>7777</td>
+          </tr>
+
+        </table>
+    </section>
+    <br>
+    <hr>
+    <!--table dengan colspan dan caption-->
+    <section>
+        <h2>3.table dengan colspan dan caption</h2>
+        <p>colspan digunakan unruk menggabungkan beberapa tabelsecara horizontal</p>
+        <table border="1" cellpadding = "10" cellspacing = "0">
+            
+        <caption>
+            data mahasiswa prodi SI
+
+        </caption>
+        <tr>
+            <th>nim</th>
+            <th>nama</th>
+            <th colspan="2">kontak</th>
+            
+        </tr>
+        <tr>
+            <th></th>
+            <th></th>
+            <th>email</th>
+            <th>telepon</th>
+
+        </tr>
+        <tr>
+            <td>78786786767</td>
+            <td>udin</td>
+            <td>udin@gmail.com</td>
+            <td>7987877777</td>
+        </tr>
+
+        <tr>
+              <td>241091700301</td>
+            <td>Dyaz</td>
+            <td>rifqydyaz@gmail.com</td>
+            <td>8786756767</td>
+        </tr>
+
+        <tr>
+              <td>241091700294</td>
+            <td>rohendi</td>
+            <td>rohen@gmail.com</td>
+            <td>12543234</td>
+        </tr>
+
+        <tr>
+              <td>241091700320</td>
+            <td>bayu</td>
+            <td>uyab@gmail.com</td>
+            <td>543866535</td>
+        </tr>
+
+        <tr>
+              <td>241091700324</td>
+            <td>hasan</td>
+            <td>rizsan@gmail.com</td>
+            <td>54524787</td>
+        </tr>
+        </table>
+
+    </section>
+    <br>
+    <hr>
+    <!--table dengan rowspan dan caption-->
+    <section>
+        <h2>4.table dengan rowspan dan caption</h2>
+        <p>rowspan digunaakan untuk menggabungkan beberapa baris secara vertikal</p>
+        <table border="1" cellpadding = "10" cellspacing = "0"> 
+            <caption> data mahasiswa dan matakuliah</caption>
+            <tr>
+                <th>no</th>
+                <th>nama</th>
+                <th>mata kuliah</th>
+            </tr>
+            <tr>
+                <td rowspan="3">1</td>
+                <td rowspan="3">gama</td>
+                <td>pemrogramann web</td>
+
+            </tr>
+            <tr>
+                <td>manajemen sains</td>
+            </tr>
+            <tr>
+                <td>statistika</td>
+            </tr>
+<tr>
+    <td rowspan="2">2</td>
+    <td rowspan="2">dyz</td>
+    <TD>kecerdasan bisnis</TD>
+</tr>
+<tr>
+    <td>CRM</td>
+</tr>
+        </table>
+    </section>
+    <br>
+    <hr>
+     <section>
+        <h2>contoh</h2>
+        <p>latihan</p>
+        <table border="1" cellpadding = "10" cellspacing = "0">
+
+            <caption>jadwal kuliah</caption>
+        
+           <tr>
+            <td rowspan="2">no</td>
+            <td rowspan="2">nama</td>
+            <td rowspan="2">kode kelas</td>
+            <th colspan="3" style="text-align: center;">Jadwal</th>
+            <td rowspan="2">MK</td>
+            
+           </tr>
+           <tr>
+            <th>hari</th>
+            <th>jam</th>
+            <th>ruang</th>
+   
+           </tr>
+           <tr>
+            <td rowspan="3"> 1</td>
+            <td rowspan="3">Dyaz</td>
+            <td rowspan="3">05sisp005</td>
+            <td>senin</td>
+            <td>07.00-09.00</td>
+            <td>SA666</td>
+            <td>CRM</td>
+           </tr>
+           <tr>
+            <td>selasa</td>
+            <td>10.00-12.00</td>
+            <td>SA601</td>
+            <td>ERP</td>
+         </tr>
+
+         <tr>
+            <td>Rabu</td>
+            <td>13.00-15.00</td>
+            <td>SA518</td>
+            <td>pemrograman web</td>
+         </tr>
+
+         <tr>
+    <td rowspan="3">2</td>
+    <td rowspan="3">Rifqy</td>
+    <td rowspan="3">05sisp006</td>
+    <td>Senin</td>
+    <td>09.00-11.00</td>
+    <td>SA601</td>
+    <td>PBO</td>
+</tr>
+<tr>
+    <td>Rabu</td>
+    <td>13.00-15.00</td>
+    <td>SA518</td>
+    <td>Web Programming</td>
+</tr>
+
+        </table>
+     </section>
+</body>
+</html>
