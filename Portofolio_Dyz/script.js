@@ -198,7 +198,7 @@ const daftarProject = [
     status: "Proyek UAS",
     deskripsi: "Aplikasi media sosial seperti X (Twitter) yang hanya bisa diakses mahasiswa UNPAM, dengan ruang untuk setiap program studi.",
     teknologi: ["Flutter", "Firebase", "Firebase Authentication"],
-    gambar: "images/app_logo.png"
+    gambar: "images/app_logo.jpg"
   }
 ];
 
