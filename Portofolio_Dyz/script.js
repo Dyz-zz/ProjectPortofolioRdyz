@@ -170,13 +170,13 @@ window.addEventListener("resize", () => {
 // Project detail : tambahkan detail: true, lalu isi kategori, status, deskripsi, teknologi, gambar
 // Opsional       : gambar (screenshot, menggantikan pratinjau langsung), hp: true (pratinjau seukuran HP)
 const daftarProject = [
-  { nama: "Project 01", ket: "Perkenalan HTML", link: "projects/P1_Perkenalan.html" },
-  { nama: "Project 02", ket: "Halaman Profil Sederhana", link: "projects/P2.html" },
-  { nama: "Project 03", ket: "Halaman Deskripsi Sederhana", link: "projects/P3.html" },
-  { nama: "Project 04", ket: "HTML List", link: "projects/P4_LIST.html" },
-  { nama: "Project 05", ket: "HTML Link", link: "projects/Pertemuan5/P5_LINK6.html" },
-  { nama: "Project 06", ket: "Praktik Gambar", link: "projects/Pertemuan6/P6_PraktikGambar.html" },
-  { nama: "Project 07", ket: "HTML Table", link: "projects/P7_Table.html" },
+  { nama: "Project 01", ket: "Perkenalan HTML", link: "P1_Perkenalan.html" },
+  { nama: "Project 02", ket: "Halaman Profil Sederhana", link: "P2.html" },
+  { nama: "Project 03", ket: "Halaman Deskripsi Sederhana", link: "P3.html" },
+  { nama: "Project 04", ket: "HTML List", link: "P4_LIST.html" },
+  { nama: "Project 05", ket: "HTML Link", link: "Pertemuan5/P5_LINK6.html" },
+  { nama: "Project 06", ket: "Praktik Gambar", link: "Pertemuan6/P6_PraktikGambar.html" },
+  { nama: "Project 07", ket: "HTML Table", link: "P7_Table.html" },
   { nama: "Project 08", ket: "Website Pendaftaran", link: "projects/Pertemuan8/pendaftaran.html" },
   { nama: "Project 09", ket: "Profil Mahasiswa", link: "projects/Pertemuan9/P9_index.html" },
   { nama: "Project 10", ket: "Website Perpustakaan", link: "projects/Pertemuan10/index.html" },
@@ -387,12 +387,13 @@ window.addEventListener("resize", () => {
 
 // ===== HALAMAN VIDEO (isi "sumber" dengan link TikTok atau file mp4) =====
 const daftarVideo = [
-  { judul: "Yuharam", sumber: "videos/bias1.mp4" },
-  { judul: "Liz", sumber: "videos/bias2.mp4" },
-  { judul: "LeeSeo", sumber: "videos/bias3.mp4" },
-  { judul: "Rei", sumber: "videos/bias4.mp4" },
-  { judul: "Wonyoung", sumber: "videos/bias5.mp4" }
+  { judul: "Yuharam", sumber: "Videos/Bias1.mp4" },
+  { judul: "Liz", sumber: "Videos/Bias2.mp4" },
+  { judul: "LeeSeo", sumber: "Videos/Bias3.mp4" },
+  { judul: "Rei", sumber: "Videos/Bias4.mp4" },
+  { judul: "Wonyoung", sumber: "Videos/Bias5.mp4" }
 ];
+
 
 const gridVideo = document.getElementById("gridVideo");
 if (gridVideo) {
