@@ -170,13 +170,13 @@ window.addEventListener("resize", () => {
 // Project detail : tambahkan detail: true, lalu isi kategori, status, deskripsi, teknologi, gambar
 // Opsional       : gambar (screenshot, menggantikan pratinjau langsung), hp: true (pratinjau seukuran HP)
 const daftarProject = [
-  { nama: "Project 01", ket: "Perkenalan HTML", link: "P1_Perkenalan.html" },
-  { nama: "Project 02", ket: "Halaman Profil Sederhana", link: "P2.html" },
-  { nama: "Project 03", ket: "Halaman Deskripsi Sederhana", link: "P3.html" },
-  { nama: "Project 04", ket: "HTML List", link: "P4_LIST.html" },
-  { nama: "Project 05", ket: "HTML Link", link: "Pertemuan5/P5_LINK6.html" },
-  { nama: "Project 06", ket: "Praktik Gambar", link: "Pertemuan6/P6_PraktikGambar.html" },
-  { nama: "Project 07", ket: "HTML Table", link: "P7_Table.html" },
+   { nama: "Project 01", ket: "Perkenalan HTML", link: "projects/P1_Perkenalan.HTML" },
+  { nama: "Project 02", ket: "Halaman Profil Sederhana", link: "projects/P2.HTML" },
+  { nama: "Project 03", ket: "Halaman Deskripsi Sederhana", link: "projects/P3.HTML" },
+  { nama: "Project 04", ket: "HTML List", link: "projects/P4_LIST.HTML" },
+  { nama: "Project 05", ket: "HTML Link", link: "projects/Pertemuan5/P5_LINK6.html" },
+  { nama: "Project 06", ket: "Praktik Gambar", link: "projects/Pertemuan6/P6_PraktikGambar.html" },
+  { nama: "Project 07", ket: "HTML Table", link: "projects/P7_Table.HTML" },
   { nama: "Project 08", ket: "Website Pendaftaran", link: "projects/Pertemuan8/pendaftaran.html" },
   { nama: "Project 09", ket: "Profil Mahasiswa", link: "projects/Pertemuan9/P9_index.html" },
   { nama: "Project 10", ket: "Website Perpustakaan", link: "projects/Pertemuan10/index.html" },
@@ -184,8 +184,11 @@ const daftarProject = [
   { nama: "Project 12", ket: "Perhitungan Nilai", link: "projects/Pertemuan13/index.html" },
   { nama: "Project 13", ket: "Perhitungan Belanja", link: "projects/Pertemuan15/index.html" },
   { nama: "Project 14", ket: "Darkmode/Lightmode", link: "projects/Pertemuan17/index.html" },
-  { nama: "Project 15", ket: "Mouseover", link: "projects/Pertemuan18/index.html" },
+  { nama: "Project 15", ket: "Mouseover", link: "projects/pertemuan18/index.html" },
   { nama: "Project 16", ket: "Latihan JQuery", link: "projects/Pertemuan19/index.html" },
+
+
+
   { nama: "Project 17", ket: "Dyz Portofolio", link: "https://dyazportfolio.wordpress.com/" },
   { nama: "Project 18", ket: "TechNexa", link: "https://dev-tech-nexan.pantheonsite.io/" },
   {
