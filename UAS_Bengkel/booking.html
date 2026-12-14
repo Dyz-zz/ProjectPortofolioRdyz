@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Form booking servis motor: pilih motor, layanan, sparepart, dan jadwal.">
+  <title>Maju Motor | Booking Servis</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔧</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">🔧 Maju Motor</a>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="sparepart.html">Sparepart</a>
+      <a href="booking.html" class="aktif">Booking Servis</a>
+      <a href="status.html">Status Servis</a>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Booking Servis</h1>
+      <p>Pilih motor dulu, karena harga jasa dan sparepart menyesuaikan kapasitas mesin (cc).</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div id="hasilBooking" class="sukses" role="status" hidden></div>
+
+    <form id="formBooking" novalidate>
+      <fieldset>
+        <legend>1. Pilih Motor</legend>
+        <div class="field">
+          <label for="motor">Merek / Tipe Motor</label>
+          <select id="motor"></select>
+          <small class="error" id="error-motor"></small>
+        </div>
+        <div id="blokLain" class="baris" hidden>
+          <div class="field">
+            <label for="namaLain">Nama / Tipe Motor</label>
+            <input type="text" id="namaLain" placeholder="Contoh: Honda Karisma">
+            <small class="error" id="error-namaLain"></small>
+          </div>
+          <div class="field">
+            <label for="ccLain">Kapasitas Mesin (cc)</label>
+            <input type="number" id="ccLain" placeholder="125">
+            <small class="error" id="error-ccLain"></small>
+          </div>
+        </div>
+        <p id="infoKelas" class="info-kelas"></p>
+      </fieldset>
+
+      <fieldset>
+       <legend>2. Pilih Layanan</legend>
+<p class="info-kelas">Harga layanan sudah termasuk jasa bongkar pasang. Oli dan sparepart dihitung terpisah.</p>
+<div id="daftarLayanan" class="daftar-layanan"></div>
+<p id="saranPart" class="info-kelas" hidden></p>
+<small class="error" id="error-layanan"></small>
+      </fieldset>
+
+      <fieldset>
+        <legend>3. Sparepart (opsional)</legend>
+        <div id="daftarKeranjang"></div>
+        <a href="sparepart.html" class="btn-kecil tautan-tombol">+ Tambah Sparepart</a>
+      </fieldset>
+
+      <fieldset>
+        <legend>4. Data Pemilik & Kendaraan</legend>
+        <div class="baris">
+          <div class="field">
+            <label for="nama">Nama Pemilik</label>
+            <input type="text" id="nama" placeholder="Contoh: Budi Santoso">
+            <small class="error" id="error-nama"></small>
+          </div>
+          <div class="field">
+            <label for="hp">No. HP</label>
+            <input type="tel" id="hp" placeholder="08xxxxxxxxxx">
+            <small class="error" id="error-hp"></small>
+          </div>
+        </div>
+        <div class="baris">
+          <div class="field">
+            <label for="plat">Plat Nomor</label>
+            <input type="text" id="plat" placeholder="B 1234 XYZ">
+            <small class="error" id="error-plat"></small>
+          </div>
+          <div class="field">
+            <label for="tahun">Tahun</label>
+            <input type="number" id="tahun" placeholder="2020">
+            <small class="error" id="error-tahun"></small>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>5. Jadwal Servis</legend>
+        <div class="baris">
+          <div class="field">
+            <label for="tanggal">Tanggal</label>
+            <input type="date" id="tanggal">
+            <small class="error" id="error-tanggal"></small>
+          </div>
+          <div class="field">
+            <label for="jam">Jam</label>
+            <select id="jam"></select>
+            <div id="slotJam" class="slot-jam" role="group" aria-label="Pilih jam servis"></div>
+            <small class="error" id="error-jam"></small>
+          </div>
+        </div>
+        <div class="field">
+          <label for="keluhan">Keluhan (opsional)</label>
+          <textarea id="keluhan" rows="3" placeholder="Contoh: mesin kasar saat digas"></textarea>
+        </div>
+      </fieldset>
+
+      <section class="ringkasan" aria-label="Ringkasan biaya">
+        <p>Biaya jasa servis <strong id="totalJasa">Rp 0</strong></p>
+        <p>Sparepart <strong id="totalSparepart">Rp 0</strong></p>
+        <p class="ringkasan-total">Estimasi total <strong id="totalBiaya">Rp 0</strong></p>
+      </section>
+
+      <button type="submit" class="btn">Kirim Booking</button>
+    </form>
+  </main>
+
+  <footer class="footer">
+  <div class="footer-kontak">
+  <p>📞 <a href="tel:+6281219702137">0812-1970-2137</a></p>
+    <p>✉️ <a href="mailto:majumotor@gmail.com">majumotor@gmail.com</a></p>
+    <p>📍 Jl. Raya Pandeglang, Banten</p>
+  </div>
+  <p>&copy; 2026 Maju Motor. Buka Senin–Sabtu, 08.00–17.00.</p>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

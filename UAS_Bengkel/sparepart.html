@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Katalog sparepart motor dengan harga sesuai kapasitas mesin (cc).">
+  <title>Maju Motor | Sparepart</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔧</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">🔧 Maju Motor</a>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="sparepart.html" class="aktif">Sparepart</a>
+      <a href="booking.html">Booking Servis</a>
+      <a href="status.html">Status Servis</a>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Katalog Sparepart</h1>
+      <p>Pilih motor Anda, lalu harga dan daftar sparepart menyesuaikan. Harga adalah contoh.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="field pilih-motor">
+      <label for="motorSparepart">Motor Anda</label>
+      <select id="motorSparepart"></select>
+      <p id="infoKelas" class="info-kelas"></p>
+    </div>
+
+    <section class="filter" aria-label="Pencarian dan kategori">
+      <input type="search" id="cariSparepart" placeholder="Cari sparepart, misal: busi, kampas, oli...">
+      <div class="tab" id="tabKategori"></div>
+    </section>
+
+    <div id="gridSparepart" class="grid grid-part"></div>
+    <p id="kosongSparepart" class="info-kosong" hidden>Sparepart tidak ditemukan.</p>
+  </main>
+
+<div class="bar-keranjang">
+  <div id="panelKeranjang" class="panel-keranjang" hidden></div>
+  <div class="bar-isi">
+    <button type="button" id="btnKeranjang" class="btn-keranjang" aria-expanded="false">🛒 0 item · Rp 0 ▲</button>
+    <a href="booking.html" class="btn">Lanjut Booking</a>
+  </div>
+</div>
+
+  <footer class="footer">
+  <div class="footer-kontak">
+    <p>📞 <a href="tel:+6281219702137">0812-1970-2137</a></p>
+    <p>✉️ <a href="mailto:majumotor@gmail.com">majumotor@gmail.com</a></p>
+    <p>📍 Jl. Raya Pandeglang, Banten</p>
+  </div>
+  <p>&copy; 2026 Maju Motor. Buka Senin–Sabtu, 08.00–17.00.</p>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

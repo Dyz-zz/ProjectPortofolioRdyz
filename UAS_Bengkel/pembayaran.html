@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pembayaran servis motor dan struk.">
+  <title>Maju Motor | Pembayaran</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔧</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">🔧 Maju Motor</a>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="sparepart.html">Sparepart</a>
+      <a href="booking.html">Booking Servis</a>
+      <a href="status.html" class="aktif">Status Servis</a>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Pembayaran</h1>
+      <p>Periksa rincian struk, pilih metode bayar, lalu selesaikan pembayaran.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div id="pesanBayar" class="pesan-info" role="status" hidden></div>
+
+    <article id="struk" class="struk" hidden></article>
+
+    <form id="formBayar" novalidate hidden>
+      <fieldset>
+        <legend>Metode Pembayaran</legend>
+        <div class="daftar-layanan">
+          <label class="pilihan"><input type="radio" name="metode" value="Tunai"><span>Tunai</span></label>
+          <label class="pilihan"><input type="radio" name="metode" value="Transfer"><span>Transfer Bank</span></label>
+          <label class="pilihan"><input type="radio" name="metode" value="QRIS"><span>QRIS / E-Wallet</span></label>
+        </div>
+        <small class="error" id="error-metode"></small>
+
+        <div id="infoMetode" class="info-metode"></div>
+
+        <div class="field" id="blokTunai" hidden>
+          <label for="uang">Uang diterima (Rp)</label>
+          <input type="number" id="uang" min="0" step="1000" placeholder="Contoh: 250000">
+          <small class="error" id="error-uang"></small>
+          <p class="kembalian">Kembalian: <strong id="kembalian">Rp 0</strong></p>
+        </div>
+      </fieldset>
+
+      <button type="submit" class="btn">Bayar Sekarang</button>
+    </form>
+
+  <div id="aksiStruk" class="aksi-struk" hidden>
+  <button type="button" id="btnUnduh" class="btn">⬇️ Unduh Struk (PDF)</button>
+  <button type="button" id="btnCetak" class="btn btn-gelap">🖨️ Cetak Struk</button>
+  <a href="status.html" class="btn btn-gelap">Kembali ke Status</a>
+</div>
+  </main>
+
+   <footer class="footer">
+  <div class="footer-kontak">
+    <p>📞 <a href="tel:+6281219702137">0812-1970-2137</a></p>
+    <p>✉️ <a href="mailto:majumotor@gmail.com">majumotor@gmail.com</a></p>
+    <p>📍 Jl. Raya Pandeglang, Banten</p>
+  </div>
+  <p>&copy; 2026 Maju Motor. Buka Senin–Sabtu, 08.00–17.00.</p>
+</footer>
+<!-- di bagian bawah body: jsPDF harus lebih dulu dari script.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

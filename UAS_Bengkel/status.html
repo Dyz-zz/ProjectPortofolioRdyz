@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pantau status servis motor dan riwayat booking Anda.">
+  <title>Maju Motor | Status Servis</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔧</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">🔧 Maju Motor</a>
+ <nav class="nav" aria-label="Navigasi utama">
+  <a href="index.html">Beranda</a>
+  <a href="sparepart.html">Sparepart</a>
+  <a href="booking.html">Booking Servis</a>
+  <a href="status.html">Status Servis</a>
+</nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Status Servis</h1>
+      <p>Cari booking dengan kode, nama, atau plat, lalu pantau progres servis motor Anda.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="filter" aria-label="Pencarian dan filter">
+      <input type="search" id="cari" placeholder="Cari kode booking, nama, atau plat...">
+      <div class="tab" id="tabStatus">
+        <button type="button" class="tab-btn aktif" data-status="Semua">Semua</button>
+        <button type="button" class="tab-btn" data-status="Menunggu">Menunggu</button>
+        <button type="button" class="tab-btn" data-status="Dikerjakan">Dikerjakan</button>
+        <button type="button" class="tab-btn" data-status="Selesai">Selesai</button>
+        <button type="button" class="tab-btn" data-status="Dibatalkan">Dibatalkan</button>
+      </div>
+    </section>
+
+    <div id="daftarBooking"></div>
+    <p id="kosong" class="kosong">
+      <span class="besar">🛵</span>
+      Belum ada booking yang cocok.<br>
+      <a href="booking.html">Buat booking baru</a>
+    </p>
+  </main>
+
+  <footer class="footer">
+  <div class="footer-kontak">
+    <p>📞 <a href="tel:+6281219702137">0812-1970-2137</a></p>
+    <p>✉️ <a href="mailto:majumotor@gmail.com">majumotor@gmail.com</a></p>
+    <p>📍 Jl. Raya Pandeglang, Banten</p>
+  </div>
+  <p>&copy; 2026 Maju Motor. Buka Senin–Sabtu, 08.00–17.00.</p>
+</footer>
+
+  <!-- jQuery HARUS di atas script.js -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
